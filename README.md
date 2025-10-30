@@ -134,17 +134,6 @@ Geetha  (Score: 1.00)
 
 ---
 
-## Version and License
-**Version:** 1.0 (October 2025)  
-**License:** MIT License  
-
----
-
-## Author
-**Somisetti Leelavathi**  
-📧 [leelavathisomisetti79@gmail.com](mailto:leelavathisomisetti79@gmail.com)  
-💼 GitHub: [leela2003](https://github.com/leela2003)
-
 ---
 
 © 2025 Somisetti Leelavathi | All Rights Reserved
