@@ -133,7 +133,3 @@ Geetha  (Score: 1.00)
 - Documentation: `README.md`  
 
 ---
-
----
-
-© 2025 Somisetti Leelavathi | All Rights Reserved
